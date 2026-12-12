@@ -1,0 +1,9 @@
+{
+  "name": "final-exam-prep",
+  "version": "1.0.0",
+  "private": true,
+  "description": "중학교 1학년 기말고사 대비 웹 앱 (6과목 660문항 · 실제 기출 포함)",
+  "scripts": {
+    "build": "echo 'Static site ready'"
+  }
+}
